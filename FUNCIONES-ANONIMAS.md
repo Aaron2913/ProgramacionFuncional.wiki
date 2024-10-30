@@ -1,7 +1,7 @@
 ##  Funciones Anonimas
 ***
 
-Una función anónima es una función que no tiene ningún nombre. Estas funciones suelen definirse inline y pueden asignarse a una variable o pasarse como argumento a otra función.
+Una función anónima es una función que no tiene ningún nombre. Estas funciones suelen definirse  y pueden asignarse a una variable o pasarse como argumento a otra función.
 
 Las funciones anónimas son útiles cuando se necesita una definición rápida de una función y no hay intención de reutilizarla en otra parte del código.
 
